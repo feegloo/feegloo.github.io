@@ -56,12 +56,12 @@
   </script>
   <link rel="stylesheet" href="/vibe-ios-app/drawing-editor.css?v=graphite-5">
   <script src="/vibe-ios-app/drawing-editor.js?v=deselect-gesture-1"></script>
-  <link rel="stylesheet" href="/vibe-ios-app/style.css?v=compact-error-gap-6">
+  <link rel="stylesheet" href="/vibe-ios-app/style.css?v=app-platform-1">
 </head>
 <body>
   <main>
-    <h1>Create your iOS app with an AI agent prompt and install app on iPhone with TestFlight.</h1>
-    <p class="header-subtext">Then continue building the app on Github repository with your favorite AI tool, like ChatGPT, Claude, Copilot or others.</p>
+    <h1>Create an app with AI and install it on iPhone with TestFlight.</h1>
+    <p class="header-subtext">Choose Swift for iOS or Kotlin for Android and iOS. Continue building in GitHub with your preferred AI tool.</p>
     <div id="invitation-error" class="invitation-error" role="alert"></div>
 
     <form id="create-ios-app-form" class="card" novalidate hidden>
@@ -80,6 +80,14 @@
         </div>
         <input id="app-name" name="appName" type="text" autocomplete="off" required aria-describedby="app-name-error">
         <p id="app-name-error" class="error-message" role="tooltip">App name must be between 2 and 30 characters.</p>
+      </div>
+
+      <div class="field">
+        <label for="app-platform">Platform</label>
+        <select id="app-platform" name="platform">
+          <option value="swift">Swift (iOS)</option>
+          <option value="kotlin">Kotlin (Android + iOS)</option>
+        </select>
       </div>
 
       <div class="field" data-field="initialPrompt">
@@ -140,7 +148,7 @@
     </section>
   </main>
 
-  <script src="/vibe-ios-app/index.js?v=github-click-only-12"></script>
+  <script src="/vibe-ios-app/index.js?v=app-platform-1"></script>
 
 </body>
 </html>

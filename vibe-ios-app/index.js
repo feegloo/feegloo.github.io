@@ -177,6 +177,7 @@
   function buildRequestPayload() {
     const payload = new FormData();
     payload.append('email', document.getElementById('email').value.trim());
+    payload.append('platform', document.getElementById('app-platform').value);
     payload.append('appName', document.getElementById('app-name').value.trim());
     payload.append(
       'prompt',

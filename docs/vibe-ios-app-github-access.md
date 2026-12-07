@@ -2,6 +2,10 @@
 
 Paths: `vibe-ios-app/index.js`, `vibe-ios-app/index.html`, `vibe-ios-app/index.test.cjs`.
 
+The Platform selector defaults to **Swift (iOS)**. **Kotlin (Android + iOS)**
+creates a Compose Multiplatform project. Both variants use TestFlight for iPhone.
+For Kotlin, download a debug APK through **Actions > Compile Android** in the generated repository.
+
 The form email is used for Apple/TestFlight. Repository access belongs to the account
 verified by GitHub OAuth, not an email or username entered into the form.
 The backend binds that identity to the request; an already linked request cannot be
