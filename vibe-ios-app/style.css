@@ -519,9 +519,10 @@ button[type="submit"]:focus-visible {
   }
 
   textarea {
-    height: calc(125px / .875);
-    min-height: calc(125px / .875);
-    margin-bottom: calc(125px - 125px / .875);
+    --prompt-height: 86px;
+    height: calc(var(--prompt-height) / .875);
+    min-height: calc(var(--prompt-height) / .875);
+    margin-bottom: calc(var(--prompt-height) - var(--prompt-height) / .875);
     padding-top: calc(8px / .875);
     padding-bottom: calc(8px / .875);
   }
