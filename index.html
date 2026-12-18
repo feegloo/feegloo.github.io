@@ -113,7 +113,7 @@
   }
   </script>
   <link rel="icon" href="/favicon.png">
-  <link rel="stylesheet" href="/portfolio/styles.css?v=13">
+  <link rel="stylesheet" href="/portfolio/styles.css?v=14">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FT1KCDMZJQ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-FT1KCDMZJQ');</script>
 </head>
@@ -225,7 +225,7 @@
       <div class="wrap section">
         <div class="section-head lab-head"><div><h2 id="lab-title">AI Engineering Lab</h2><p class="section-kicker">Independent projects <span class="lab-period">· 2026 - Present</span></p></div><p>Three personal projects: working with LLM agents, retrieval and automated software delivery.</p></div>
         <div class="lab-list">
-          <article class="lab-card">
+          <article class="lab-card lab-card--chatrag">
             <div class="lab-copy"><p class="lab-type">Retrieval-augmented generation</p><h3>ChatRAG</h3><p>Chat with uploaded documents and images, generate content, and share conversations. I built the end-to-end RAG pipeline: document content is embedded with text-embedding-3-large, stored in PostgreSQL (pgvector) and retrieved as context for gpt-6.2-sol. Images are generated with gpt-image-2.6-sunburst. To optimize costs on Google Cloud Platform, I implemented on-demand backend wake-up and automatic shutdown after inactivity.</p><div class="tags"><span>Vue</span><span>Node.js + Koa</span><span>Python + FastAPI</span><span>LangChain</span><span>OpenAI</span><span>PostgreSQL + pgvector</span><span>Google Cloud Platform</span></div><div class="lab-links"><a href="https://chatrag.app/" target="_blank" rel="noopener noreferrer">Live app <span class="link-icon" aria-hidden="true"></span></a><a href="https://github.com/feegloo/chatrag-app" target="_blank" rel="noopener noreferrer">Source code <span class="link-icon" aria-hidden="true"></span></a></div></div>
             <div class="lab-media">
               <div class="lab-visual rag" role="img" aria-label="ChatRAG: uploaded PDFs and images are indexed with embeddings, stored in pgvector, retrieved using the user's question and passed to an LLM for a grounded conversation">
@@ -233,8 +233,8 @@
                 <div class="flow"><div class="flow-node"><span class="flow-icon">▤</span><b>Upload</b><small>PDFs &amp; images</small></div><span class="flow-arrow">→</span><div class="flow-node"><span class="flow-icon">◈</span><b>Index</b><small>Cloud Run<br>Embeddings</small></div><span class="flow-arrow">→</span><div class="flow-node"><span class="flow-icon">⌕</span><b>RAG</b><small>pgvector<br>Relevant context</small></div><span class="flow-arrow">→</span><div class="flow-node highlight"><span class="flow-icon">✳︎</span><b>Chat</b><small>LLM answers &amp; analysis</small></div></div>
                 <div class="workflow-detail"><span>User question + conversation history</span><span>→</span><span>Context-aware answer with citations</span></div>
               </div>
-              <a class="lab-screenshot" href="/portfolio/images/chatrag-desktop.jpg?v=2" target="_blank" rel="noopener noreferrer" aria-label="View ChatRAG desktop conversation with NASA PDF, citations and AI-generated illustration full size"><img src="/portfolio/images/chatrag-desktop.jpg?v=2" alt="ChatRAG desktop conversation with NASA PDF, citations and AI-generated illustration" width="1363" height="1853" loading="lazy" decoding="async"></a>
             </div>
+            <a class="lab-screenshot" href="/portfolio/images/chatrag-desktop.jpg?v=3" target="_blank" rel="noopener noreferrer" aria-label="View ChatRAG desktop conversation with an Aesop fable PDF, cited answer and generated illustration at full size"><img src="/portfolio/images/chatrag-desktop.jpg?v=3" alt="ChatRAG desktop conversation showing an Aesop fable PDF, a cited answer and an AI-generated illustration" width="1363" height="1360" loading="lazy" decoding="async"></a>
           </article>
           <article class="lab-card">
             <div class="lab-copy"><p class="lab-type">Agentic software delivery</p><h3>Vibe iOS App</h3><p>A prompt-to-app platform that connects a web form, Supabase, GitHub repository provisioning, an AI coding agent, automated builds and TestFlight. The workflow supports Swift and Kotlin Multiplatform, central signing and TestFlight, plus reviewed App Store metadata and media uploads.</p><div class="tags"><span>TypeScript</span><span>Supabase</span><span>GitHub Actions</span><span>Copilot</span><span>Swift</span><span>Kotlin Multiplatform</span></div><div class="lab-links"><a href="/vibe-ios-app/" target="_blank" rel="noopener noreferrer">Platform (invitation required) <span class="link-icon" aria-hidden="true"></span></a><a href="https://apps.apple.com/pl/app/hrv-breathing-asmr-meditation/id6814169597" target="_blank" rel="noopener noreferrer">My example app on App Store <span class="link-icon" aria-hidden="true"></span></a></div></div>
