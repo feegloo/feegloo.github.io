@@ -62,7 +62,7 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .role-label { color: var(--accent); font-size: 12px; font-weight: 700; }
 .current-role h3 { font-size: 18px; letter-spacing: -.45px; line-height: 1.3; margin-top: 2px }
 .current-role h3 span { font-weight: 400; display: inline-block }
-.current-role p,.role-date { color: var(--muted); font-size: 13px; line-height: 1.55 }
+.role-date { color: var(--muted); font-size: 13px; line-height: 1.55 }
 .role-date { white-space: nowrap; text-align: right }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; row-gap: 44px }
 .project-card { background: transparent; display: flex; flex-direction: column; gap: 18px; min-width: 0; border-bottom: 1px solid var(--line); padding-bottom: 25px }
@@ -98,12 +98,12 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 
 .project-body { padding: 0; flex: 1; display: flex; flex-direction: column }
 .project-meta { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 700; line-height: 1.4 }
-.project-meta span:first-child { color: var(--accent); letter-spacing: .02em }
+.project-meta span:first-child { color: var(--accent); font-size: 14px; letter-spacing: .02em }
 .project-meta span:last-child { color: var(--muted); font-weight: 400; white-space: nowrap }
 .project-location { font-size: 13px; color: var(--muted); margin-top: 5px }
-.project-body h3,.lab-copy h3 { font-size: 27px; font-weight: 600; line-height: 1.15; letter-spacing: -.04em; margin: 10px 0 5px }
-.project-role { color: var(--muted); font-size: 13px; font-weight: 650; margin-bottom: 10px }
-.project-body>p:not(.project-role):not(.project-location) { line-height: 1.55; font-size: 15px }
+.project-body h3,.lab-copy h3 { font-size: 28px; font-weight: 700; line-height: 1.15; letter-spacing: -.04em; margin: 10px 0 5px }
+.project-label { color: var(--muted); font-size: 15px; font-weight: 650; margin: 0 0 12px }
+.project-body>p:not(.project-label):not(.project-location) { line-height: 1.55; font-size: 15px }
 .contributions { padding-left: 17px; margin: 11px 0 18px; color: var(--muted); font-size: 14px; line-height: 1.5 }
 .contributions li+li { margin-top: 4px }
 .tags { display: flex; flex-wrap: wrap; column-gap: 0; row-gap: 4px; align-items: center; margin-top: auto; font-size: 12px; color: var(--muted) }
@@ -120,7 +120,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .career-date { font-size: 13px; font-weight: 700; line-height: 1.5 }
 .career-date span { font-weight: 400; color: var(--muted) }
 .career-row h3 { font-size: 17px; line-height: 1.4; font-weight: 650 }
-.career-row h3 span { display: inline-block; font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 11px }
+.career-company { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 3px }
+.career-row .career-project { font-weight: 650 }
 .career-row p { font-size: 14px; color: var(--muted); line-height: 1.55; margin-top: 4px }
 .career-transition { font-size: 15px; line-height: 1.55; margin-top: 20px; max-width: 880px }
 .work-foot { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-top: 17px; font-size: 13px; color: var(--muted) }
@@ -237,9 +238,11 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
   .project-card { gap: 16px; padding-bottom: 20px }
   .project-body { padding-top: 0 }
   .project-meta { font-size: 11px }
+  .project-meta span:first-child { font-size: 13px }
+  .project-label { font-size: 14px }
   .project-location { font-size: 12px }
   .project-body h3 { font-size: 24px }
-  .project-body>p:not(.project-role):not(.project-location) { font-size: 14px }
+  .project-body>p:not(.project-label):not(.project-location) { font-size: 14px }
   .career-history { margin-top: 35px; padding-top: 24px }
   .career-intro { grid-template-columns: 1fr; gap: 11px; margin-bottom: 20px }
   .career-intro>p { font-size: 14px }
@@ -300,8 +303,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .current-role { grid-template-columns: 1fr 1fr; gap: 36px; padding: 20px 0; align-items: center }
 .current-copy { min-width: 0 }
 .current-heading { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start }
-.current-role h3 { font-size: 24px; margin: 11px 0 }
-.current-role .current-copy p { font-size: 15px }
+.current-role .project-body h3 { font-size: 28px; font-weight: 700; line-height: 1.15; letter-spacing: -.04em; margin: 10px 0 5px }
+.current-role .current-copy>p:not(.project-label):not(.project-location) { font-size: 15px; color: var(--ink) }
 .current-role .tags { margin-top: 15px }
 .current-role .project-visual { height: 200px; min-height: 200px }
 .cyber-visual { background: linear-gradient(140deg,#d9e3ed,#c0d0e0); color: #28415e }
@@ -361,7 +364,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 @media(max-width:760px) {
   .current-role { grid-template-columns: 1fr; gap: 16px; padding: 17px 0; }
   .current-role .project-visual { min-height: 200px; height: 200px }
-  .current-copy .role-date { text-align: right }
+  .current-role .project-body h3 { font-size: 24px }
+  .current-role .current-copy>p:not(.project-label):not(.project-location) { font-size: 14px }
   .project-visual { height: 213px; min-height: 213px; padding: 16px 13px }
   .visual-stage { gap: 7px }
   .visual-widget { padding: 8px; gap: 6px }
