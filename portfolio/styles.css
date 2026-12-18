@@ -495,3 +495,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 /* Give the detailed document conversation room to remain readable on desktop. */
 .lab-card--chatrag > .lab-screenshot { grid-column: 1 / -1; width: 100%; max-width: 1120px; justify-self: center; }
 @media (min-width: 761px) { .lab-card--chatrag { row-gap: 22px; } }
+
+/* Keep each AI project screenshot directly below its project and workflow. */
+.lab-card > .lab-screenshot { grid-column: 1 / -1; width: 100%; max-width: 1120px; justify-self: center; }
+.lab-card--vibe > .lab-screenshot { max-width: 744px; }
+@media (min-width:761px) { .lab-card { row-gap: 22px; } }
