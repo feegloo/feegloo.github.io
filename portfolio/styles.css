@@ -479,3 +479,12 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
   .fusion-parameter,.fusion-block { height: 55px; }
   .workflow-detail { font-size: 10px; }
 }
+
+/* Desktop UI previews, following the workflow illustrations. */
+.lab-media { display: grid; gap: 12px; min-width: 0; width: 100%; }
+.lab-media .lab-visual { width: 100%; max-width: none; }
+.lab-screenshot { display: block; min-width: 0; border: 1px solid #737571; border-radius: 8px; overflow: hidden; }
+.lab-screenshot img { display: block; width: 100%; height: auto; }
+@media (min-width:761px) and (max-width:1000px) { .lab-media { max-width: 670px; } }
+.commerce-stage .module-stack { flex-shrink: 0; }
+@media (max-width:420px) { .commerce-stage { gap: 5px; } .commerce-stage .module-stack { flex: 0 1 36%; } .commerce-stage .store-window { flex: 1; } .commerce-stage .window-top { white-space: normal; } .commerce-stage .window-top span { overflow-wrap: anywhere; } .commerce-stage .inject-arrow { flex-basis: 39px; } }
