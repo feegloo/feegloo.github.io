@@ -399,3 +399,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 
 .contact-links a { align-items: center; }
 .nav-cv .link-icon,.button .link-icon,.contact-links .link-icon { margin-left: 0; }
+
+.project-type-greenfield { color: #286347; font-weight: 650; }
+.project-label-separator { color: var(--muted); }
+
+.project-name,.career-row .career-project { color: #315d78; }
