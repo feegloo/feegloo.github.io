@@ -65,7 +65,7 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .current-role p,.role-date { color: var(--muted); font-size: 13px; line-height: 1.55 }
 .role-date { white-space: nowrap; text-align: right }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; row-gap: 44px }
-.project-card { background: transparent; display: flex; flex-direction: column; min-width: 0; border-bottom: 1px solid var(--line); padding-bottom: 25px }
+.project-card { background: transparent; display: flex; flex-direction: column; gap: 18px; min-width: 0; border-bottom: 1px solid var(--line); padding-bottom: 25px }
 .project-visual{min-height:230px;height:240px;padding:18px 22px 15px;display:flex;flex-direction:column;position:relative;overflow:hidden;background:#dce7dc}
 .visual-caption{font-size:10px;letter-spacing:1.35px;font-weight:800;opacity:.85}
 .visual-stage{flex:1;display:flex;justify-content:center;align-items:center;gap:10px;min-height:0}
@@ -96,7 +96,7 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .bars i:nth-child(2){height:70%}.bars i:nth-child(3){height:54%}.bars i:nth-child(4){height:83%}.bars i:nth-child(5){height:100%;background:#245c70}
 .commerce-visual{background:linear-gradient(145deg,#ede5d9,#e2ccb3);color:#5d4434}
 
-.project-body { padding: 18px 0 0; flex: 1; display: flex; flex-direction: column }
+.project-body { padding: 0; flex: 1; display: flex; flex-direction: column }
 .project-meta { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 700; line-height: 1.4 }
 .project-meta span:first-child { color: var(--accent); letter-spacing: .02em }
 .project-meta span:last-child { color: var(--muted); font-weight: 400; white-space: nowrap }
@@ -234,7 +234,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
   .cover-type small { font-size: 11px }
   .analytics-visual .cover-type>span { font-size: clamp(19px,5.5vw,30px) }
   .pitch,.cover-chart { height: 107px }
-  .project-body { padding-top: 14px }
+  .project-card { gap: 16px; padding-bottom: 20px }
+  .project-body { padding-top: 0 }
   .project-meta { font-size: 11px }
   .project-location { font-size: 12px }
   .project-body h3 { font-size: 24px }
