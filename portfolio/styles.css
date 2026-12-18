@@ -391,3 +391,11 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
   .department-choices,.workflow-detail { font-size: 9px; gap: 4px }
 }
 @media(max-width:370px) { .project-visual { padding-inline: 10px } .flow { gap: 3px } .flow-node small { font-size: 9px } .visual-widget b { font-size: 13px } .lesson-play { flex-basis: 36px; width: 36px; height: 36px } }
+
+/* A monochrome external-link arrow, independent of emoji fonts. */
+.link-icon { display: inline-block; position: relative; width: .84em; height: .84em; flex: 0 0 .84em; vertical-align: -.03em; color: inherit; margin-left: .1em; }
+.link-icon::before { content: ""; position: absolute; width: 1em; height: 1.35px; max-width: 100%; background: currentColor; left: 0; top: 50%; transform: rotate(-45deg); transform-origin: center; }
+.link-icon::after { content: ""; position: absolute; top: .05em; right: .05em; width: .40em; height: .40em; border-top: 1.35px solid currentColor; border-right: 1.35px solid currentColor; }
+
+.contact-links a { align-items: center; }
+.nav-cv .link-icon,.button .link-icon,.contact-links .link-icon { margin-left: 0; }
