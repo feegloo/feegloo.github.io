@@ -414,3 +414,68 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .flow-icon.form-icon { display: block; position: relative; width: 1.42em; height: .88em; border: 1.5px solid currentColor; border-radius: .13em; margin: .15em auto .17em; }
 .flow-icon.form-icon::before { content: ""; position: absolute; left: .22em; top: .23em; width: .56em; height: .1em; background: currentColor; box-shadow: 0 .23em 0 currentColor; opacity: .8; }
 .flow-icon.form-icon::after { content: ""; position: absolute; left: .88em; top: .16em; bottom: .16em; width: 1px; background: currentColor; }
+
+/* Responsive review: keep the reading order, align visuals and give diagrams room. */
+.current-role .project-visual { height: 240px; min-height: 240px; }
+.flow { align-items: stretch; }
+.flow-arrow { align-self: center; flex: 0 0 auto; }
+.flow-icon.phone-icon { display: block; position: relative; width: .63em; height: 1.12em; border: 1.5px solid currentColor; border-radius: .13em; margin: .04em auto; }
+.phone-icon::after { content: ""; position: absolute; width: .23em; height: 1px; border-radius: 1px; background: currentColor; bottom: .1em; left: 50%; transform: translateX(-50%); }
+.fusion-stage { grid-template-columns: minmax(0,1fr) 20px minmax(0,1.25fr) 20px minmax(0,1.05fr); }
+@media (min-width:1051px) {
+  .pitch { max-width: 302px; height: 137px; }
+  .visual-widget { max-width: 170px; }
+  .learning-window { flex-basis: 282px; }
+  .ai-module { flex-basis: 146px; }
+  .store-window { flex-basis: 263px; }
+  .module-stack { flex-basis: 164px; }
+  .data-column { width: 132px; }
+  .data-warehouse,.data-chart { width: 144px; }
+  .data-column,.data-warehouse,.data-chart { font-size: 11px; }
+  .flow-node b { font-size: 13px; }
+  .flow-node small { font-size: 11px; }
+  .workflow-detail,.department-choices { font-size: 11px; }
+}
+@media (min-width:761px) and (max-width:1000px) {
+  .lab-card { grid-template-columns: 1fr; align-items: start; gap: 18px; }
+  .lab-visual { width: 100%; max-width: 670px; }
+  .flow-node { min-height: 112px; }
+  .flow-node b { font-size: 13px; }
+  .flow-node small { font-size: 11px; }
+}
+@media (min-width:761px) and (max-width:900px) {
+  .hero-intro { grid-template-columns: 1fr; gap: 25px; }
+  .hero-about { max-width: 650px; }
+  .current-role,.project-grid { grid-template-columns: 1fr; }
+  .current-role { gap: 18px; }
+  .project-visual { width: 100%; }
+  .project-card { gap: 18px; }
+}
+@media (max-width:760px) {
+  html { scroll-padding-top: 120px; }
+  .main-nav { padding-top: 0; }
+  .main-nav a { min-height: 34px; display: flex; align-items: center; }
+  .current-role .project-visual { min-height: 213px; height: 213px; }
+  .fusion-stage { grid-template-columns: minmax(0,1fr) 14px minmax(0,1.25fr) 14px minmax(0,1.05fr); }
+  .lab-visual { padding: 14px 10px; }
+  .flow-node b { font-size: 11px; }
+  .flow-node small { font-size: 10px; }
+}
+@media (max-width:420px) {
+  .department-choices { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .department-choices span:first-child { grid-column: 1/-1; text-align: left; padding: 0; }
+  .department-choices span { font-size: 10px; }
+}
+@media (max-width:360px) {
+  .flow { flex-direction: column; gap: 4px; }
+  .flow-node,.flow-node.highlight { width: 100%; display: grid; grid-template-columns: 32px 1fr; gap: 3px 8px; justify-items: start; text-align: left; min-height: 64px; padding: 9px 12px; }
+  .flow-node .flow-icon { grid-column: 1; grid-row: 1/3; justify-self: center; align-self: center; }
+  .flow-node b,.flow-node small { grid-column: 2; font-size: 12px; }
+  .flow-arrow { transform: rotate(90deg); line-height: 1.1; }
+  .expertise-grid { grid-template-columns: 1fr; gap: 0; }
+  .expertise-grid article { padding: 13px 0; }
+  .expertise-grid article+article { border-top: 1px solid var(--line); }
+  .fusion-inputs,.fusion-logic,.fusion-result,.fusion-connect,.fusion-merge { grid-template-rows: 27px 55px 55px; }
+  .fusion-parameter,.fusion-block { height: 55px; }
+  .workflow-detail { font-size: 10px; }
+}
