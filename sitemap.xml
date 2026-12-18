@@ -3,6 +3,8 @@
   <url>
     <loc>https://aleksanderfigiel.pl/</loc>
   </url>
+  <url><loc>https://aleksanderfigiel.pl/CV/</loc></url>
+  <url><loc>https://aleksanderfigiel.pl/cover-letter/</loc></url>
   <url>
     <loc>https://aleksanderfigiel.pl/udid/</loc>
   </url>
@@ -19,3 +21,4 @@
   <url><loc>https://aleksanderfigiel.pl/chatgpt-wlasny-plugin/</loc></url>
   <url><loc>https://aleksanderfigiel.pl/naprawa-workflow-z-ai/</loc></url>
 </urlset>
+
