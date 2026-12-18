@@ -520,4 +520,4 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .app-store-preview:hover .app-store-caption { color: #e8d7b6; }
 
 /* Inline video keeps the same responsive browser frame as the screenshots. */
-.lab-screenshot video { display: block; width: 100%; height: auto; aspect-ratio: 1366 / 682; background: #091722; }
+.lab-screenshot video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #091722; }
