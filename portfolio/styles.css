@@ -19,8 +19,8 @@ h1,h2,h3,p { margin: 0 }
 .wrap { width: min(1190px, calc(100% - 88px)); margin-inline: auto }
 .skip { position: absolute; top: -150px; left: 8px; z-index: 20; padding: 12px; background: white; color: var(--ink) }
 .skip:focus { top: 8px }
-.site-header { position: sticky; top: 0; z-index: 10; background: var(--paper) }
-.nav { display: flex; align-items: center; justify-content: space-between; gap: 27px; padding-block: 22px; border-bottom: 1px solid var(--ink) }
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--ink) }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 27px; padding-block: 22px }
 .brand { font-size: 15px; font-weight: 700; white-space: nowrap; letter-spacing: -.3px }
 .main-nav, .doc-nav { display: flex; align-items: center; gap: 24px; font-size: 13px; white-space: nowrap }
 .main-nav a:hover,.doc-nav a:hover { color: var(--accent) }
