@@ -513,3 +513,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 @media (max-width: 540px) { .browser-bar { padding: 6px; gap: 6px; } .browser-controls { gap: 5px; font-size: 16px; } .browser-url { font-size: 11px; gap: 5px; padding: 5px 6px; } }
 
 .lab-card--chatrag > .lab-screenshot { max-width: 850px; }
+
+/* Published iPhone app example, directly beneath the Vibe form. */
+.app-store-caption { padding: 12px 15px; background: #303632; color: #f0eee6; font-size: clamp(14px, 1.7vw, 18px); font-weight: 600; line-height: 1.4; }
+.app-store-caption .link-icon { margin-left: .18em; }
+.app-store-preview:hover .app-store-caption { color: #e8d7b6; }
