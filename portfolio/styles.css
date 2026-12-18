@@ -488,3 +488,6 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 @media (min-width:761px) and (max-width:1000px) { .lab-media { max-width: 670px; } }
 .commerce-stage .module-stack { flex-shrink: 0; }
 @media (max-width:420px) { .commerce-stage { gap: 5px; } .commerce-stage .module-stack { flex: 0 1 36%; } .commerce-stage .store-window { flex: 1; } .commerce-stage .window-top { white-space: normal; } .commerce-stage .window-top span { overflow-wrap: anywhere; } .commerce-stage .inject-arrow { flex-basis: 39px; } }
+
+/* Keep project headings aligned with the top of their diagrams. */
+.lab-card { align-items: start; }
