@@ -98,8 +98,8 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 
 .project-body { padding: 0; flex: 1; display: flex; flex-direction: column }
 .project-meta { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 700; line-height: 1.4 }
-.project-meta span:first-child { color: var(--accent); font-size: 14px; letter-spacing: .02em }
-.project-meta span:last-child { color: var(--muted); font-weight: 400; white-space: nowrap }
+.project-meta > span:first-child { color: var(--accent); font-size: 14px; letter-spacing: .02em }
+.project-meta > span:last-child { color: var(--muted); font-weight: 400; white-space: nowrap }
 .project-location { font-size: 13px; color: var(--muted); margin-top: 5px }
 .project-body h3,.lab-copy h3 { font-size: 28px; font-weight: 700; line-height: 1.15; letter-spacing: -.04em; margin: 10px 0 5px }
 .project-label { color: var(--muted); font-size: 15px; font-weight: 650; margin: 0 0 12px }
@@ -238,7 +238,7 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
   .project-card { gap: 16px; padding-bottom: 20px }
   .project-body { padding-top: 0 }
   .project-meta { font-size: 11px }
-  .project-meta span:first-child { font-size: 13px }
+  .project-meta > span:first-child { font-size: 13px }
   .project-label { font-size: 14px }
   .project-location { font-size: 12px }
   .project-body h3 { font-size: 24px }
@@ -404,3 +404,13 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .project-label-separator { color: var(--muted); }
 
 .project-name,.career-row .career-project { color: #315d78; }
+
+.company-link,.project-name-link,.career-project-link,.education-link { color: inherit; text-decoration: underline; text-decoration-thickness: .07em; text-underline-offset: .20em; }
+.career-project-link { color: #315d78; font-weight: 650; }
+.education-link { color: #315d78; }
+.company-link .link-icon,.project-name-link .link-icon,.career-project-link .link-icon,.education-link .link-icon { font-size: .85em; }
+
+.lab-period { color: #dec6a2; font-weight: 700; white-space: nowrap; }
+.flow-icon.form-icon { display: block; position: relative; width: 1.42em; height: .88em; border: 1.5px solid currentColor; border-radius: .13em; margin: .15em auto .17em; }
+.flow-icon.form-icon::before { content: ""; position: absolute; left: .22em; top: .23em; width: .56em; height: .1em; background: currentColor; box-shadow: 0 .23em 0 currentColor; opacity: .8; }
+.flow-icon.form-icon::after { content: ""; position: absolute; left: .88em; top: .16em; bottom: .16em; width: 1px; background: currentColor; }
