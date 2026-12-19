@@ -526,12 +526,10 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .lab-screenshot { text-decoration: none; color: inherit; }
 .lab-screenshot:focus-visible { outline: 2px solid #e8d7b6; outline-offset: 4px; }
 .browser-bar { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 8px 10px; background: #e7e8e9; color: #33383d; border-bottom: 1px solid #bbbfc2; }
-.browser-controls { display: flex; gap: 9px; align-items: center; color: #545a60; font-size: 19px; line-height: 1; flex: 0 0 auto; }
-.browser-controls span { opacity: .48; }
+.browser-controls { display: block; flex: none; width: 92px; height: 20px; color: #545a60; }
 .browser-url { display: flex; align-items: center; gap: 7px; min-width: 0; flex: 1; border-radius: 6px; background: #f7f8f8; padding: 5px 9px; color: #32363a; font-size: 12px; line-height: 1.35; overflow-wrap: anywhere; }
-.browser-lock { display: inline-block; flex: 0 0 8px; width: 8px; height: 7px; border: 1px solid currentColor; border-radius: 2px; position: relative; margin-top: 3px; }
-.browser-lock::before { content: ''; position: absolute; width: 4px; height: 5px; border: 1px solid currentColor; border-bottom: 0; border-radius: 4px 4px 0 0; left: 1px; bottom: 5px; }
-@media (max-width: 540px) { .browser-bar { padding: 6px; gap: 6px; } .browser-controls { gap: 5px; font-size: 16px; } .browser-url { font-size: 11px; gap: 5px; padding: 5px 6px; } }
+.browser-lock { display: block; flex: none; width: 16px; height: 16px; color: #545a60; }
+@media (max-width: 540px) { .browser-bar { padding: 6px; gap: 6px; } .browser-controls { width: 69px; height: 15px; } .browser-lock { width: 14px; height: 14px; } .browser-url { font-size: 11px; gap: 5px; padding: 5px 6px; } }
 
 .lab-card--chatrag > .lab-screenshot { max-width: 1020px; }
 
