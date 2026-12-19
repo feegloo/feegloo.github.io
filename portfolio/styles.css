@@ -71,6 +71,10 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .role-date { white-space: nowrap; text-align: right }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; row-gap: 44px }
 .project-card { background: transparent; display: flex; flex-direction: column; gap: 18px; min-width: 0; border-bottom: 1px solid var(--line); padding-bottom: 25px }
+.project-grid > .project-card:last-child { border-bottom: 0 }
+@media (min-width:901px) {
+  .project-grid > .project-card:nth-last-child(2):nth-child(odd) { border-bottom: 0 }
+}
 .project-visual{min-height:230px;height:240px;padding:18px 22px 15px;display:flex;flex-direction:column;position:relative;overflow:hidden;background:#dce7dc}
 .visual-caption{font-size:10px;letter-spacing:1.35px;font-weight:800;opacity:.85}
 .visual-stage{flex:1;display:flex;justify-content:center;align-items:center;gap:10px;min-height:0}
