@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
   --paper: #f7f6f2;
+  --header-bg: #efeee9;
   --ink: #232323;
   --muted: #5b5b58;
   --line: #c9c6bf;
@@ -10,7 +11,7 @@
   --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 * { box-sizing: border-box }
-html { scroll-behavior: smooth; scroll-padding-top: 114px }
+html { background-color: var(--header-bg); scroll-behavior: smooth; scroll-padding-top: 114px }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased }
 a { color: inherit; text-decoration: none }
 a:hover { text-decoration: underline; text-underline-offset: 4px }
@@ -19,7 +20,7 @@ h1,h2,h3,p { margin: 0 }
 .wrap { width: min(1190px, calc(100% - 88px)); margin-inline: auto }
 .skip { position: absolute; top: -150px; left: 8px; z-index: 20; padding: 12px; background: white; color: var(--ink) }
 .skip:focus { top: 8px }
-.site-header { position: sticky; top: 0; z-index: 10; background: #efeee9; border-bottom: 1px solid var(--line) }
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--header-bg); border-bottom: 1px solid var(--line) }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 27px; padding-block: 22px }
 .brand { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; white-space: nowrap; line-height: 1.2; font-size: 18px }
 .brand-name { font-weight: 700; letter-spacing: -.4px }
