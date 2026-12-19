@@ -21,15 +21,20 @@ h1,h2,h3,p { margin: 0 }
 .skip:focus { top: 8px }
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--ink) }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 27px; padding-block: 22px }
-.brand { font-size: 15px; font-weight: 700; white-space: nowrap; letter-spacing: -.3px }
+.brand { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; white-space: nowrap; line-height: 1.2; font-size: 18px }
+.brand-name { font-weight: 700; letter-spacing: -.4px }
+.brand-since { font-size: 12px; color: var(--muted) }
+@media (min-width:761px) {
+  .nav { display: grid; grid-template-columns: 1fr auto 1fr; padding-block: 18px }
+  .doc-nav { justify-self: end }
+}
 .main-nav, .doc-nav { display: flex; align-items: center; gap: 24px; font-size: 13px; white-space: nowrap }
 .main-nav a:hover,.doc-nav a:hover { color: var(--accent) }
 .doc-nav { gap: 15px }
 .nav-cv { background: var(--ink); color: var(--paper); padding: 6px 15px; display: flex; align-items: center; gap: 12px; font-weight: 700 }
 .nav-cv:hover { background: var(--accent); color: white!important; text-decoration: none }
 .hero { padding-top: 48px; padding-bottom: 0 }
-.hero-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 34px }
-.hero-top p { color: var(--muted); font-size: 13px; letter-spacing: .01em }
+.hero-top { margin-bottom: 34px }
 h1 { font-family: var(--serif); font-size: clamp(52px, 8.9vw, 122px); font-weight: 400; line-height: .99; letter-spacing: -.072em; color: var(--ink) }
 .hero-intro { display: grid; grid-template-columns: 1fr 1.03fr; gap: 62px; align-items: start; padding-bottom: 46px }
 .hero-role { font: 500 clamp(25px, 3.2vw, 43px)/1.12 var(--sans); letter-spacing: -.045em; margin: 0 }
@@ -193,7 +198,6 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
   .nav { gap: 16px }
   .main-nav { gap: 16px }
   .hero-intro { gap: 35px }
-  .hero-top p { text-align: right }
   .project-grid { gap: 30px }
   .project-visual { padding: 21px 16px 30px; gap: 10px; min-height: 220px }
   .metrics { gap: 15px }
@@ -205,13 +209,13 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
   html { scroll-padding-top: 114px }
   .wrap { width: calc(100% - 34px) }
   .nav { flex-wrap: wrap; padding-block: 12px; gap: 10px }
-  .brand { font-size: 14px }
+  .brand { font-size: 16px }
+  .brand-since { font-size: 11px }
   .doc-nav { gap: 12px; font-size: 12px }
   .nav-cv { padding: 5px 10px; gap: 5px }
   .main-nav { order: 3; width: 100%; justify-content: space-between; gap: 6px; padding: 6px 0 0; font-size: 12px }
   .hero { padding-top: 27px }
-  .hero-top { flex-direction: column; align-items: flex-start; gap: 9px; margin-bottom: 26px }
-  .hero-top p { font-size: 12px }
+  .hero-top { margin-bottom: 26px }
   h1 { font-size: clamp(46px, 10.5vw, 76px); line-height: .99; letter-spacing: -.065em }
   .hero-intro { grid-template-columns: 1fr; gap: 27px; padding-bottom: 31px }
   .hero-role { font-size: clamp(29px,6.6vw,43px) }
@@ -283,7 +287,7 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 }
 @media(max-width:370px) {
   .wrap { width: calc(100% - 26px) }
-  .brand { font-size: 12px }
+  .brand { font-size: 15px }
   .doc-nav { gap: 8px; font-size: 11px }
   .main-nav { font-size: 11px }
   h1 { font-size: 43px }
