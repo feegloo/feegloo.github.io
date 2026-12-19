@@ -519,7 +519,7 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 
 /* Keep each AI project screenshot directly below its project and workflow. */
 .lab-card > .lab-screenshot { grid-column: 1 / -1; width: 100%; max-width: 1120px; justify-self: center; }
-.lab-card--vibe > .lab-screenshot { max-width: 744px; }
+.lab-card--vibe > .lab-screenshot { max-width: 803px; }
 @media (min-width:761px) { .lab-card { row-gap: 22px; } }
 
 /* Browser chrome for live project links. */
