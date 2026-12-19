@@ -540,3 +540,6 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 
 /* Inline video keeps the same responsive browser frame as the screenshots. */
 .lab-screenshot video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #091722; }
+@media (min-width: 1051px) {
+  .lab-card > .lab-video-preview { width: 80%; max-width: 896px; }
+}
