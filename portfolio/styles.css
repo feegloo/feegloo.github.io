@@ -558,3 +558,9 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 @media (min-width: 1051px) {
   .lab-card > .lab-video-preview { width: 68%; max-width: 762px; }
 }
+
+.fusion-inputs .fusion-parameter { padding: 1px 3px; line-height: 1.15; gap: 1px; }
+.fusion-parameter svg { display: block; flex: none; width: 25.6px; height: 16px; fill: #47558f; }
+@media (max-width: 360px) {
+  .fusion-parameter svg { width: 22.4px; height: 14px; }
+}
