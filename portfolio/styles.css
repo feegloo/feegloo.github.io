@@ -349,6 +349,16 @@ h2 { font: 400 clamp(32px, 4vw, 52px)/1.08 var(--serif); letter-spacing: -.049em
 .fusion-col-label { font-size: 10px; font-weight: 700; line-height: 1.15; text-align: center; color: #343c69; align-self: end }
 .fusion-parameter,.fusion-block { height: 47px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 6px; padding: 4px 6px; background: #f6f5ff; border: 1px solid #9fa8cf; text-align: center; font-size: 11px; line-height: 1.2; position: relative; min-width: 0 }
 .fusion-block b { font-size: 12px }
+.fusion-logic .fusion-block {
+  background: #14151b;
+  color: #fafaff;
+  border-color: #06070b;
+  box-shadow: inset 0 1px #ffffff20, 0 2px 4px #18193425;
+}
+.fusion-logic b { display: flex; align-items: baseline; gap: .45em; }
+.fusion-logic b i { font: italic 1.2em/1 Georgia, serif; color: #c4caff; }
+.fusion-logic small { color: #d3d5e0; text-wrap: balance; }
+.fusion-logic .fusion-block::before, .fusion-logic .fusion-block::after { background: #c4caff; border-color: #222431; }
 .fusion-block small { font-size: 10px }
 .fusion-block:before,.fusion-block:after { content: ''; width: 6px; height: 6px; border: 1px solid #7d89b6; background: #fff; position: absolute; top: calc(50% - 3px); border-radius: 50% }
 .fusion-block:before { left: -4px }.fusion-block:after { right: -4px }
